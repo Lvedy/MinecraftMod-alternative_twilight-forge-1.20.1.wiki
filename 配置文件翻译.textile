@@ -1,3 +1,4 @@
+配置文件是ATModConfig.properties
 对应的机制修改是否开启,1为开启，0为关闭
 NagaSwitch = 1
 LichModify = 1

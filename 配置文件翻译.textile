@@ -28,6 +28,8 @@ NagaStop = 20
 NagaReduceDamage1 = 60
 娜迦破头后的减伤
 NagaReduceDamage2 = 20
+巫妖黑曜石技能是否启用，0为禁用，1为启用
+LichObsidianSwitch = 1
 巫妖黑曜石囚笼释放后多久会回血，单位Tick
 LichObsidian = 300
 巫妖黑曜石回血回复数
